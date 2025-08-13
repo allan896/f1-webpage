@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fórmula 1 - Todo sobre el Deporte</title>
+    <link rel="stylesheet" href="1.css">
+</head>
+<body>
+    <header>
+        <h1>El Apasionante Mundo de la Fórmula 1</h1>
+        <nav>
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#acerca">Acerca de F1</a></li>
+                <li><a href="#formato">Formato de Carrera</a></li>
+                <li><a href="#equipos">Equipos</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section id="inicio">
+            <h2>Bienvenido a la Fórmula 1</h2>
+            <p>La Fórmula 1 es el campeonato mundial de automovilismo de velocidad más prestigioso, donde los mejores pilotos y equipos compiten en circuitos icónicos.</p>
+            <img src="images.jpg" alt="Coche de Fórmula 1">
+        </section>
+        <section id="acerca">
+            <h2>Acerca de la Fórmula 1</h2>
+            <ul>
+                <li><strong>Historia:</strong> Fundada en 1950, la F1 ha crecido hasta convertirse en un deporte global con millones de seguidores.</li>
+                <li><strong>Organización:</strong> Regida por la Federación Internacional del Automóvil (FIA).</li>
+                <li><strong>Temporada:</strong> Consta de aproximadamente 24 Grandes Premios en diferentes países.</li>
+                <li><strong>Tecnología:</strong> Los autos son máquinas de alta ingeniería con motores híbridos de 1.6L V6 turboalimentados.</li>
+                <li><strong>Pilotos:</strong> Figuras como Lewis Hamilton, Max Verstappen y Fernando Alonso son íconos del deporte.</li>
+                <li><strong>Impacto Cultural:</strong> Popularizada por eventos como el Gran Premio de Mónaco y series como "Drive to Survive".</li>
+            </ul>
+        </section>
+        <section id="formato">
+            <h2>Formato de un Fin de Semana de Carrera</h2>
+            <ul>
+                <li><strong>Viernes - Prácticas Libres:</strong>
+                    <ul>
+                        <li>FP1 y FP2: Dos sesiones de 60 minutos para probar configuraciones de autos.</li>
+                        <li>Equipos recogen datos sobre neumáticos, aerodinámica y rendimiento.</li>
+                    </ul>
+                </li>
+                <li><strong>Sábado - Práctica y Clasificación:</strong>
+                    <ul>
+                        <li>FP3: Última práctica de 60 minutos.</li>
+                        <li>Clasificación: Tres rondas (Q1, Q2, Q3) para determinar la parrilla de salida.</li>
+                        <li>Duración total de clasificación: Aproximadamente 1 hora.</li>
+                    </ul>
+                </li>
+                <li><strong>Domingo - Carrera:</strong>
+                    <ul>
+                        <li>Distancia: 305 km o 2 horas máximo (excepto Mónaco, 260 km).</li>
+                        <li>Paradas en boxes: Estrategias para cambio de neumáticos y repostaje (prohibido desde 2010).</li>
+                        <li>Puntos: 25-18-15-12-10-8-6-4-2-1 para los 10 primeros, más 1 punto por vuelta rápida (si está entre los 10 primeros).</li>
+                    </ul>
+                </li>
+                <li><strong>Carreras Sprint (en ciertos GPs):</strong>
+                    <ul>
+                        <li>Introducidas en 2021, son carreras cortas de 100 km el sábado.</li>
+                        <li>Otorgan puntos: 8-7-6-5-4-3-2-1 para los 8 primeros.</li>
+                        <li>Determinan la parrilla para la carrera principal en algunos casos.</li>
+                    </ul>
+                </li>
+                <li><strong>Neumáticos:</strong>
+                    <ul>
+                        <li>Pirelli suministra compuestos: blando, medio y duro, además de intermedios y de lluvia.</li>
+                        <li>Estrategias de carrera dependen del desgaste y condiciones climáticas.</li>
+                    </ul>
+                </li>
+                <li><strong>Reglas Clave:</strong>
+                    <ul>
+                        <li>DRS (Drag Reduction System): Sistema de reducción de arrastre para facilitar adelantamientos en zonas designadas.</li>
+                        <li>Parque cerrado: Los autos no pueden modificarse tras la clasificación, salvo excepciones.</li>
+                        <li>Penalizaciones: Por cambios de componentes, infracciones en pista o conducta antideportiva.</li>
+                    </ul>
+                </li>
+            </ul>
+        </section>
+        <section id="equipos">
+            <h2>Equipos Principales 2025</h2>
+            <ul>
+                <li><strong>Mercedes:</strong> Dominante en la era híbrida, con Lewis Hamilton como figura clave.</li>
+                <li><strong>Ferrari:</strong> Equipo más histórico, con una base de fans global.</li>
+                <li><strong>Red Bull Racing:</strong> Actuales campeones, liderados por Max Verstappen.</li>
+                <li><strong>McLaren:</strong> En ascenso con pilotos jóvenes como Lando Norris.</li>
+                <li><strong>Aston Martin:</strong> Con Fernando Alonso, busca podios consistentes.</li>
+            </ul>
+            <button id="mostrarInfo">Mostrar Datos de Temporada</button>
+            <p id="infoAdicional" style="display: none;">La temporada 2025 incluye nuevos circuitos y regulaciones de sostenibilidad.</p>
+        </section>
+        <section id="contacto">
+            <h2>Formulario de Contacto</h2>
+            <form id="formContacto">
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" required>
+                <label for="email">Email:</label>
+                <input type="email" id="email" required>
+                <label for="equipo">Equipo Favorito:</label>
+                <select id="equipo">
+                    <option value="">Selecciona un equipo</option>
+                    <option value="Mercedes">Mercedes</option>
+                    <option value="Ferrari">Ferrari</option>
+                    <option value="Red Bull">Red Bull</option>
+                    <option value="McLaren">McLaren</option>
+                    <option value="Aston Martin">Aston Martin</option>
+                </select>
+                <label for="mensaje">Mensaje:</label>
+                <textarea id="mensaje" required></textarea>
+                <button type="submit">Enviar</button>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2025 Sitio Oficial de Fórmula 1</p>
+    </footer>
+    <script src="1.js"></script>
+</body>
+</html>
